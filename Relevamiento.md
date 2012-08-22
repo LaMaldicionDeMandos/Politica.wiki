@@ -9,3 +9,4 @@ Gris es que estan empatados, un color brillante igual al del usuario es que lo e
 **Problemas principales:** Cada provincia piensa diferente acerca de los pronlemas, para algunos unos problemas seran mas importantes y para otros no.
 
 **Ojo con opinar en contra de los partidatios (gente realmente a favor) por que con una pequeña desviacion los pierde.
+Un candidato puede aumentar la importancia de una problematica, eso hace que vaya ganando votos rapidamente si el oponente todabia no opinó, tanto a nivel provincial como nacional
