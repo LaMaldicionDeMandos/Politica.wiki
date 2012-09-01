@@ -23,6 +23,39 @@ Un candidato puede aumentar la importancia de una problematica, eso hace que vay
 Las cedes dan dinero semanalmente, ademas incrementa la conciencia de los politicos, las cedes se pueden upgradear.
 Hay varios tipos de cedes
 Solo se permite un edificio por provincia y candiato.
-Cuando se llega al ultimo nivel, se desbloquea una base operativa que se puede mover por las provincias para dar un extra de conciencia
+Cuando se llega al ultimo nivel, se desbloquea una base operativa que se puede mover por las provincias para dar un extra de conciencia.
+
 **Cedes:**
+
 Cede de Campaña: Es el edificio por defecto en la provincia de origen de cada politico, Reciven donaciones semanales, mejora la conciencia en esa provincia y desbloquea mas problematicas
+
+Oficinas de consultiria: No hace nada para darle plata al candidato, permiten recaudar un bien precioso que permite contratar operarios (mes mas tarde)
+
+Centros de difucion: Da  PR clout sirve para acumular puntos para aderirse a un grupo de interes
+
+**Aguante (Stamina)**
+Todas las acciones consumen Stamina, los discursos consumen mucha.
+
+**Anuncios**
+Ademas de los discursos se pueden dejar anuncios, que varian en costo pero tambien en poder de llegada
+* Diario
+* Radio
+* TV
+
+Todos tienen
+* Costo Inicial
+* Costo semanal
+* Cambio en la posicion del candidato x por semana
+* Cambio semanal de la posicion de los votantes x por semana
+* cambios a nivel nacional
+* bonus en la conciencia nacional
+
+**Campaña para ganar fondos**
+Consum stamina, tiene en cuenta:
+* la riquesa del estado 
+* la cantidad de veces que se hizo por estado
+* La habilidad del candidato
+* La aprobacion del estado
+
+**Aderirse a Grupos de Interes**
+Hay varios grupos de interes en los estados, aderirse a un grupo de interes incrementa la cantidad de votantes del tipo fanatico
