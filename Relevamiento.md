@@ -59,3 +59,11 @@ Consum stamina, tiene en cuenta:
 
 **Aderirse a Grupos de Interes**
 Hay varios grupos de interes en los estados, aderirse a un grupo de interes incrementa la cantidad de votantes del tipo fanatico
+
+** Atributos del candidato **
+* Stamina: Todo lo que se hace consume stamina
+* Dinero:
+* Habilidad de recibir dinero: Para cuando hace fondo de dinero
+* Carisma: Afecta a la efectividad de los discursos
+* Credibilidad: Afecta a la ectividad de las noticias en contra de otros
+* Parcialidad de los medios: Puede ser positiva o negativa, influye en los votantes independientes
