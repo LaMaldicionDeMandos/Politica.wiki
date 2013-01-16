@@ -1,0 +1,1 @@
+Para cada cosa que pase en el juego se pueden poner mensajes a modo de noticias. Tipo que se muestre un diario que diga el candidato tal viajo a cordoba y hablo de tal cosa.
