@@ -7,3 +7,5 @@ El Usuario puede elegir crear una nueva elecciones permitiendole setar cantidad 
 El Usuario puede jugar varios juegos a la vez.
 
 En el lobby tienen que aparecer la lista de salas disponibles + la opcion de crear una y tambien la lista de salas en las que ya está. El usuario no puede estar dos veces en la misma sala. 
+
+Cuando aparece un governador una de las cosas que se puede hacer para ganar la simpatia es pedirle a un amigo a que te ayude, de esta forma se puede viralizar.
