@@ -5,3 +5,5 @@ Welcome to the Politica wiki!
 [[Funcionalidad]]
 
 [[Ideas]]
+
+[[Jugabilidad por Etapas]]
