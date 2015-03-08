@@ -1,1 +1,0 @@
-# Etapa 3: Agrego concepto de características (plata y energia)
