@@ -36,3 +36,6 @@ Ejemplo
 para un valor de 31
 el array generado será
 [1,4,6,9,12]
+
+**Nota:**
+Agregar las provincias es trivial, solo hay que multiplicar los turnos por cantidad de provincias.
