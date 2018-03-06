@@ -1,7 +1,7 @@
 ## Introducción
 
 Cada provincia tiene sus votos, entonces tiene que haber un mapa con las provincias y se tiene que ver la informacion de los votos.
-Hay que representar con colores desde mas opacos hasta mas brillantes el estado de la provincia.
+Hay que representar con colores desde mas opacos hasta mas brillantes el estado de la provincia (podrian ser gris mas 3 tonos representanto una que gana por mas del Mas brillante: mas de 15%, maso: mas del 5%, mas del 2%,Gris: menos del 2%).
 **Colores del mapa:**
 Candidatos: Cada candidato tiene uno en particular Gris es que estan empatados, un color brillante igual al del usuario es que lo estas ganando, un color diferente al del usuario es que lo está ganando otro
 Gris es que estan empatados, un color brillante igual al del usuario es que lo estas ganando, un color diferente al del usuario es que lo está ganando otro.
