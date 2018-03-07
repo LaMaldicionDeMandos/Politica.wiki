@@ -7,3 +7,5 @@ Welcome to the Politica wiki!
 [[Ideas]]
 
 [[Jugabilidad por Etapas]]
+
+[[Detos de la demo]]
