@@ -135,7 +135,7 @@ uno de los - de la primera columna se fue.
 +10% conciencia
 
 Segunda vez
--12 en contra --> Parece que con -36 < X < -24 pasa a ser neutral
+-12 en contra --> Parece que con -36 < X < 30 pasa a ser neutral
 +2% votantes
 -3% de votantes del contrincante
 +10% conciencia
@@ -164,5 +164,19 @@ EI = E + 4
 * Parece que cuando uno habla a favor de una problematica, no solo cambia su propia opinion sino que tambien cambia la de los votantes, supongo que tiene que ver con la credibilidad, cuando hablo la primera vez gano 3% de los votos y el contrincante perdio 2% por lo que son 2% del contrincante + 1% de los indecisos, en la segunda vuelta, gano 2% y el contrincante perdio 3% por lo que ya no gano tantos votos pero el contrincante perdio, haciendo que se vuelvan indecisos.
 * Cada vez que se hable se adquire 10% de conciencia, por lo menos hablando de la principal problematica.
 
+
+Oklahoma:
+Tax Cuts:	--	0	++	-49	49
+Obama Care:	+	0	--	49	-64
+Reducing Unemploiment:	++	+	++	56	42
+Deficit Reduction:	+	+	++	30	49
+Arming Syrian Rebels:	0	0	0	-5	6
+
+Votantes:	40%	16%	43%
+Rating: 44%	43%
+Conciencia:	5%	7%
+
+El haber creado un anuncio de diario a favor de Tax Cuts, los puntos pasaron de -49 a -46, a la semana cambio en 1, -45
+y el porcentaje de votantes cambio, la conciencia paso de 7% a 10%, al pasar un segundo turno paso al 46% y el otro al 42%
 
 
