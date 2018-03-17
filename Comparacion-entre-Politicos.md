@@ -164,19 +164,56 @@ EI = E + 4
 * Parece que cuando uno habla a favor de una problematica, no solo cambia su propia opinion sino que tambien cambia la de los votantes, supongo que tiene que ver con la credibilidad, cuando hablo la primera vez gano 3% de los votos y el contrincante perdio 2% por lo que son 2% del contrincante + 1% de los indecisos, en la segunda vuelta, gano 2% y el contrincante perdio 3% por lo que ya no gano tantos votos pero el contrincante perdio, haciendo que se vuelvan indecisos.
 * Cada vez que se hable se adquire 10% de conciencia, por lo menos hablando de la principal problematica.
 
+Parece que por simple echo de ir a un estado, la conciencia sube 2%
 
-Oklahoma:
-Tax Cuts:	--	0	++	-49	49
-Obama Care:	+	0	--	49	-64
-Reducing Unemploiment:	++	+	++	56	42
-Deficit Reduction:	+	+	++	30	49
-Arming Syrian Rebels:	0	0	0	-5	6
+# Ocklahoma
+DR + + ++ yo: =30 otro: +49
+RU ++  ++  + yo: +56 otro: +42
+TC -- = +    yo: -49 otro +49
+OC + = -- yo: =49 otro: --64
+AW = = = yo: =10 otro: =-10
 
-Votantes:	40%	16%	43%
-Rating: 44%	43%
-Conciencia:	5%	7%
+Votantes:
+40%
+16%
+43%
 
-El haber creado un anuncio de diario a favor de Tax Cuts, los puntos pasaron de -49 a -46, a la semana cambio en 1, -45
-y el porcentaje de votantes cambio, la conciencia paso de 7% a 10%, al pasar un segundo turno paso al 46% y el otro al 42%
+Conciencia:
+Yo: 7%
+otro: 5%
 
+Rating:
+Yo: 44%
+Otro: 43%
 
+Diario a favor de DR
+DR +3.
+primer turno: mi rating: +1 su rating -1, mi conciencia +4
+segundo turno: mi rating: +1 su rating -1, mi conciencia +1
+
+# Colorado
+TC -- = ++ yo: -49 otro: +49
+RU ++  ++  + yo: +56 otro: +42
+OC ++ = --    yo: +49 otro --64
+DR + + + yo: =30 otro: +49
+AB ++ = - yo: =45 otro: =-25
+
+Votantes:
+29%
+33%
+38%
+
+Conciencia:
+Yo: 7%
+otro: 5%
+
+Rating:
+Yo: 41%
+Otro: 46%
+
+Diario a favor de AB (el 5 puesto)
+AB +3.
+primer turno: mi rating: +2 su rating -1, mi conciencia +4
+segundo turno:  
+
+Si uso radio, Conciencia +4, en el primer turno el ratin yo +2% y contrincante -2%, la conciencia +5
