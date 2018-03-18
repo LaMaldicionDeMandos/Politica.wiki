@@ -217,3 +217,219 @@ primer turno: mi rating: +2 su rating -1, mi conciencia +4
 segundo turno:  
 
 Si uso radio, Conciencia +4, en el primer turno el ratin yo +2% y contrincante -2%, la conciencia +5
+
+# Fondeo
+A medida que va consiguiendo fondeo, va vajando la cantidad de dinero que puede conseguir
+## AL
+* Fondeo: 8
+### Nuevo Mexico
+* Conciencia: 7%
+* Aprobacion: 16%
+* Plata del estado: $52.59M
+* **Fondos conseguidos: $15.000**
+ 
+## AF
+* Fondeo: 6
+### Nuevo Mexico
+* Conciencia: 7%
+* Aprobacion: 16%
+* Plata del estado: $52.59M
+* **Fondos conseguidos: $14.000**
+
+## AG
+* Fondeo: 7
+### Nuevo Mexico
+* Conciencia: 7%
+* Aprobacion: 16%
+* Plata del estado: $52.59M
+* **Fondos conseguidos: $15.000**
+### Nuevo Mexico
+* Conciencia: 7%
+* Aprobacion: 16%
+* Plata del estado: $471.62M
+* **Fondos conseguidos: $15.000**
+
+## BO
+* Fondeo: 7
+### Nuevo Mexico
+* Conciencia: 7%
+* Aprobacion: 16%
+* Plata del estado: $52.59M
+* **Fondos conseguidos: $15.000 - **
+
+## DT
+* Fondeo: 7
+### Nuevo Mexico
+* Conciencia: 7%
+* Aprobacion: 16%
+* Plata del estado: $52.59M
+* **Fondos conseguidos: $15.000 - $15.000**
+
+## JB
+* Fondeo: 5
+### Nuevo Mexico
+* Conciencia: 7%
+* Aprobacion: 16%
+* Plata del estado: $52.59M
+* **Fondos conseguidos: $13.000 - $13.000**
+
+## TR
+* Fondeo: 9
+### Nuevo Mexico
+* Conciencia: 7%
+* Aprobacion: 16%
+* Plata del estado: $52.59M
+* **Fondos conseguidos: $16.000 - $16.000**
+
+## Fondeo (calculo)
+((15 - 2fondeo) - (15 - 2fondeo)/2 + 2fondeo) = c
+Para fondeo = 1
+9.000
+Entonces, la relacion entre Plata y fondeo es...
+PK lo tengo que pasar a entero
+F = 1000((15 - 2f) - (15 - 2f)/2 + 2f)PK
+P = plata del estado
+K = 0.00000002
+
+## Segundos fondeo es 
+Conciencia: 7%, Plata: 1330.00M, F: 5 
+F(0) = 353000 
+F(1) = 338000
+F(2) = 324000
+
+Conciencia: 10%
+F(0) = 355000
+F(1) = 340000
+F(2) = 326000
+
+Conciencia: 20% 
+F(0) = 363000
+F(1) = 349000
+F(2) = 334000
+
+Conciencia: 30% 
+F(0) = 372000
+F(1) = 357000
+F(2) = 342000
+
+Conciencia: 7% Plata: 169.34
+F(0) = 44000 
+F(1) = 42000
+F(2) = 40000
+
+Conciencia: 10%
+F(0) = 44000 
+F(1) = 43000
+F(2) = 41000
+
+Conciencia: 20%
+F(0) = 45000
+F(1) = 44000
+F(2) = 42000
+
+Conciencia: 30%
+F(0) = 46000
+F(1) = 45000    -1000
+F(2) = 43000    -2000
+
+
+Conciencia: 7% Plata: 399.49M
+F(0) = 105000 
+F(1) = 101000
+F(2) = 97000
+
+Conciencia: 10%
+F(0) = 106000 
+F(1) = 102000
+F(2) = 98000
+
+Conciencia: 20%
+F(0) = 108000
+F(1) = 104000
+F(2) = 100000
+
+Conciencia: 30%
+F(0) = 111000
+F(1) = 107000
+F(2) = 102000
+
+Conciencia: 7%, Plata: 1330.00M, F: 9
+F(0) = 413000 
+F(1) = 396000
+F(2) = 380000
+
+Conciencia: 10%
+F(0) = 418000
+F(1) = 401000
+F(2) = 384000
+
+Conciencia: 20% 
+F(0) = 431000
+F(1) = 413000
+F(2) = 396000
+
+Conciencia: 30% 
+F(0) = 446000
+F(1) = 428000
+F(2) = 411000
+
+Conciencia: 7% Plata: 169.34
+F(0) = 53000 
+F(1) = 51000
+F(2) = 48000
+
+Conciencia: 10%
+F(0) = 53000 
+F(1) = 51000
+F(2) = 49000
+
+Conciencia: 20%
+F(0) = 55000
+F(1) = 53000
+F(2) = 51000
+
+Conciencia: 30%
+F(0) = 57000
+F(1) = 55000
+F(2) = 53000
+
+
+Conciencia: 7% Plata: 399.49M
+F(0) = 125000 
+F(1) = 120000
+F(2) = 115000
+
+Conciencia: 10%
+F(0) = 127000 
+F(1) = 121000
+F(2) = 116000
+
+Conciencia: 20%
+F(0) = 130000
+F(1) = 125000
+F(2) = 120000
+
+Conciencia: 30%
+F(0) = 135000
+F(1) = 130000
+F(2) = 124000
+
+Conciencia: 7% Plata: 272.93M
+F(0) = 85000 
+F(1) = 82000
+F(2) = 78000
+
+Conciencia: 10%
+F(0) = 86000 
+F(1) = 83000
+F(2) = 79000
+
+Conciencia: 20%
+F(0) = 89000
+F(1) = 86000
+F(2) = 82000
+
+Conciencia: 30%
+F(0) = 93000
+F(1) = 89000
+F(2) = 85000
