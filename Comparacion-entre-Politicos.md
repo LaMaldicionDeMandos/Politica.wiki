@@ -437,4 +437,39 @@ F(2) = 85000
 El resultado de lo anterior podria ser el siguiente.
 El resultado * 0.04273, da lo que vaja cada vez que se fondea en una provincia.
 Por lo tanto, si la primera vez la provincia fondeo 105.000, entonces la siguiente ves fondeara 105.000*0,04273*i, donde i es la cantidad de veces que se fondeo en esa privincia.
-105.000*0,04273 = 4.487, redondeando le voy a descontar 4.000, o sea que la segunda vez va a fondear 101.000 
+105.000*0,04273 = 4.487, redondeando le voy a descontar 4.000, o sea que la segunda vez va a fondear 101.000.
+El calculo del fondeo (sin tener en cuenta la conciencia que siempre fue de 7%) fue asi.
+PK lo tengo que pasar a entero
+F = 1000((15 - 2f) - (15 - 2f)/2 + 2f)PK
+P = plata del estado
+K = 0.00000002
+Entonces para un P = 399.49M y f = 5
+1000((15 - 2*5) - (15 - 2*5)/2 + 2*5)399490000*0.00000002
+1000((15 - 10) - (15 - 10)/2 + 10)*39949*0.0002
+(5 - 5/2 + 10)*39949*0.2
+13*7989.8 = 103867.4, redondiando = 104.000
+1000((15/2 + f)PK
+12.5*7989.8 = 99872.5, redondiando  = 100.000
+
+El real deberia ser 105.000
+Si agrego la conciencia C
+1000(C + f + 1)PK
+(13)39949*0.2
+
+Para otras conciencias
+C = 10, R = 106000
+16*7989.8 = mucho.
+
+Si hago lo anterior y lo de la conciencia como hago intependiente.
+1000fPK + xC = 105000 
+1000*5*399490000*0.00000002 + xC = 105000
+xC = 105000 - 1000*5*399490000*0.00000002
+xC = 105000 - 5*39949*0.2
+xC = 105000 - 39949
+xC = 65051
+x = 65051/7
+x = 9293
+
+1000fPK + 9293C
+1000*5*399490000*0.00000002 + 9293*10
+39949 + 92930 = 132879
