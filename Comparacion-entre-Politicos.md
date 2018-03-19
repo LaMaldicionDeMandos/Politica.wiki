@@ -433,3 +433,8 @@ Conciencia: 30%
 F(0) = 93000
 F(1) = 89000
 F(2) = 85000
+
+El resultado de lo anterior podria ser el siguiente.
+El resultado * 0.04273, da lo que vaja cada vez que se fondea en una provincia.
+Por lo tanto, si la primera vez la provincia fondeo 105.000, entonces la siguiente ves fondeara 105.000*0,04273*i, donde i es la cantidad de veces que se fondeo en esa privincia.
+105.000*0,04273 = 4.487, redondeando le voy a descontar 4.000, o sea que la segunda vez va a fondear 101.000 
