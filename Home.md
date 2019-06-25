@@ -9,3 +9,4 @@ Welcome to the Politica wiki!
 [[Jugabilidad por Etapas]]
 
 [[Detos de la demo]]
+[[Relevamiento Wiki]]
