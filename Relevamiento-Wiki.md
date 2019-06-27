@@ -74,8 +74,22 @@ Los operadores se contratan con plata, los operativos pueden ser para favorecer 
 |Spin Doctor|Siempre capaz de encontrar lo bueno en una situación, incluso los realmente asquerosos y malos, el Spin Doctor pulirá la reputación de un candidato como candidato. Cualquiera que sea la provincia de destino en el que reside el Spin Doctor verá un aumento de las calificaciones del 15%.|Aumenta tus calificaciones de emisión en un 15% en la provincia objetivo de destino.|Provincia|
 |Asesor de relaciones públicas|Los medios de comunicación son una institución viciosa que salta sobre los errores de cualquier candidato desfavorable como un león en un pedazo de carne cruda. El Consultor de relaciones públicas vive y respira control de daños, y asegura que cada interacción con los medios beneficie la campaña de un candidato.|Media Bias +10 puntos. Las entrevistas se vuelven más efectivas.|Bonificación permanente|
 
+### Veneficiarios
+|Operador|Descripción|Efecto|Afecta|
+|--------|-----------|------|------|
+|Fixer|Han surgido rumores de que el Fixer ha prometido apoyo. Se sabe que The Fixer utiliza su propia marca de "persuasión constructiva" en individuos que actúan en contra de sus amigos políticos. Esperemos que un candidato pueda mantener a este nuevo y poderoso compadre fuera de problemas.|Elimina uno de los operativos políticos del oponente. Desaparece con el uso.|Operativo del contrario|
+|Intimador|El Intimidator derribará los letreros de la campaña, ejercerá presión sobre las estaciones, disminuirá la conciencia y mantendrá a las personas alejadas de las urnas mediante una variedad de técnicas poco inteligentes. También usará técnicas por todo lo alto cuando sea necesario.|Reduce la conciencia del oponente en un porcentaje establecido por semana en el estado objetivo.|Provincia|
+|Desprestigiador|The Smear Merchant es rápido en el sorteo con bromas y bromas a tiempo. Al unirse a la Campaña Electoral candidata, el Comerciante de Smear atacará a su oponente con libros y escritos cómicos, cada uno lleno hasta el tope con comentarios de cortes, reduciendo las calificaciones del oponente.|Reduce la calificación de la problematica del oponente en un 15%|Provincia|
+
 
 ## Activistas
 Pueden aparecer al azar en el mapa. Aparecen en cualquier provincia, y el primer candidato que llegue es el que lo va a poder usar.
 **Nota Importante:** Si el icono del activista es amarillo, puede estar buscando ayuda o arruinar tu campaña.
 Si el activista tiene el color Verde, es bueno para tu camapaña, pero si es rojo, es dañino.
+
+|Operador|Descripción|Efecto|Afecta|
+|--------|-----------|------|------|
+|Animadora|Un ayudante alegre y, probablemente no coincidentemente, muy atractivo se ha unido al equipo de un candidato. Los expertos predicen que la animadora duplicará la concientización en cualquier estado objetivo dado ganado a través de anuncios, visitas o campañas.|Duplica todas las ganancias de Conciencia en el estado objetivo.|Provincia|
+|Definidor|El Definidor se ha unido a los equipos con un candidato, prometiendo asegurarse de que la explicación del candidato esté en el mensaje. Se asegurará de disminuir las calificaciones de la problematica del oponente del candidato (en el la provincia objetivo en el que se encuentra) en%.|Decrementa las calificaciones de la problematica del oponente en la provincia|Provincia|
+|Objetante|Un loco, desagradable y muy ligeramente ofensivo Heckler se ha unido a las filas del Equipo de Elecciones de un candidato, cuyo oponente ahora tendrá que trabajar el doble de duro en el estado objetivo en el que Heckler está entrometiéndose. Felicitaciones a un candidato por este afortunado hallazgo.|Duplica los costos de resistencia para el oponente en la provincia objetivo.|Provincia|
+|Amigo de la Farandula|Tomando un rápido respiro del foco en el estrellato de Hollywood, una estrella de cine aclamada por la crítica ha programado las próximas semanas para respaldar a un candidato. Dispuesto a mudarse a cualquier estado objetivo que se considere necesario, este nuevo activo para un candidato El Equipo de Elecciones aumentará la conciencia de su amigo político desde hace mucho tiempo semanalmente.|Aumenta la conciencia en una provincia en un + 3% por semana.|Provincia
